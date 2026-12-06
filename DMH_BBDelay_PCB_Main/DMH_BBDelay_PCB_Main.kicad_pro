@@ -769,7 +769,7 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR50-51,#PWR54,#PWR119,#PWR209,#PWR264,#PWR281,#PWR286,U3,U22,U24-25,U32,RV13,RV28,R41-42",
     "variants": []
   },
   "sheets": [
@@ -828,6 +828,10 @@
     [
       "9104bdbd-0802-4c59-bf61-2977ca5bff15",
       "Input Filter B"
+    ],
+    [
+      "a3061ce3-d424-4f24-802d-0f8c2c8c03cb",
+      "BBD A"
     ],
     [
       "0bc6b9e8-2a23-483c-9bc6-99b99ebe2845",
