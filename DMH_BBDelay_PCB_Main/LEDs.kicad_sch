@@ -2049,16 +2049,16 @@
 		(uuid "250ac018-0192-4623-85d4-ce0e442533e7")
 	)
 	(junction
+		(at 50.8 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ad12e23-3d4c-43b7-9722-530233fd4a62")
+	)
+	(junction
 		(at 88.9 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fd82647-5bfb-4a6a-8e5d-464739eb2135")
-	)
-	(junction
-		(at 63.5 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33e6e644-837c-41a6-880b-1acc42f22e75")
 	)
 	(junction
 		(at 228.6 106.68)
@@ -2091,10 +2091,10 @@
 		(uuid "8201bea1-6d65-4602-b9e2-934b973dd6f1")
 	)
 	(junction
-		(at 50.8 38.1)
+		(at 76.2 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a7702d8a-c38f-4119-8b71-c4a41036ce84")
+		(uuid "d7444ecd-a21e-4fe0-85de-91bda2b875e4")
 	)
 	(junction
 		(at 203.2 109.22)
@@ -2224,7 +2224,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 38.1) (xy 85.09 38.1)
+			(xy 67.31 38.1) (xy 85.09 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2394,7 +2394,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 38.1) (xy 50.8 40.64)
+			(xy 76.2 38.1) (xy 76.2 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2434,7 +2434,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 48.26) (xy 63.5 50.8)
+			(xy 50.8 48.26) (xy 50.8 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2494,16 +2494,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 38.1) (xy 72.39 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6154f84d-afcf-417d-a717-6854908eac1a")
-	)
-	(wire
-		(pts
 			(xy 92.71 38.1) (xy 114.3 38.1)
 		)
 		(stroke
@@ -2554,7 +2544,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 38.1) (xy 63.5 38.1)
+			(xy 50.8 38.1) (xy 59.69 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2584,7 +2574,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 38.1) (xy 63.5 40.64)
+			(xy 50.8 38.1) (xy 50.8 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2964,7 +2954,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 48.26) (xy 50.8 50.8)
+			(xy 76.2 48.26) (xy 76.2 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3976,7 +3966,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 50.8 0)
+		(at 50.8 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3987,7 +3977,7 @@
 		(fields_autoplaced yes)
 		(uuid "43296678-f99d-4bc8-9eb9-df29e00500cd")
 		(property "Reference" "#PWR0126"
-			(at 63.5 57.15 0)
+			(at 50.8 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3998,7 +3988,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 55.88 0)
+			(at 50.8 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4008,7 +3998,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 50.8 0)
+			(at 50.8 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4019,7 +4009,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 50.8 0)
+			(at 50.8 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4030,7 +4020,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 50.8 0)
+			(at 50.8 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4214,7 +4204,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 63.5 44.45 270)
+		(at 50.8 44.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4225,7 +4215,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f91a708-9827-4f68-a0c6-3fa7f0c6bd1a")
 		(property "Reference" "D16"
-			(at 66.04 43.1799 90)
+			(at 53.34 43.1799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4236,7 +4226,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 66.04 45.7199 90)
+			(at 53.34 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4247,7 +4237,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 63.5 44.45 0)
+			(at 50.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4258,7 +4248,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 63.5 44.45 0)
+			(at 50.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +4259,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 63.5 44.45 0)
+			(at 50.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,7 +4270,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 63.5 44.45 0)
+			(at 50.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4291,7 +4281,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 63.5 44.45 0)
+			(at 50.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4634,7 +4624,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 76.2 38.1 90)
+		(at 63.5 38.1 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -4645,7 +4635,7 @@
 		(dnp no)
 		(uuid "817366ca-629c-4f27-bc28-60d3929584af")
 		(property "Reference" "R185"
-			(at 76.2 32.766 90)
+			(at 63.5 32.766 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4654,8 +4644,8 @@
 				)
 			)
 		)
-		(property "Value" "14k"
-			(at 76.2 35.052 90)
+		(property "Value" "1k"
+			(at 63.5 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4665,7 +4655,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 76.454 39.116 90)
+			(at 63.754 39.116 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4676,7 +4666,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 38.1 0)
+			(at 63.5 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4687,7 +4677,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 76.2 38.1 0)
+			(at 63.5 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4963,7 +4953,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 50.8 0)
+		(at 76.2 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4974,7 +4964,7 @@
 		(fields_autoplaced yes)
 		(uuid "abaa4da6-4112-4a33-9a12-e2647dc03b6d")
 		(property "Reference" "#PWR0116"
-			(at 50.8 57.15 0)
+			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4985,7 +4975,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 55.88 0)
+			(at 76.2 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4995,7 +4985,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 50.8 0)
+			(at 76.2 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5006,7 +4996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 50.8 0)
+			(at 76.2 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +5007,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 50.8 0)
+			(at 76.2 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,7 +5375,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 50.8 44.45 0)
+		(at 76.2 44.45 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5396,7 +5386,7 @@
 		(dnp no)
 		(uuid "d54e4e5f-c33f-4acf-ae1f-2c89e54c46f9")
 		(property "Reference" "R180"
-			(at 48.26 43.1799 0)
+			(at 73.66 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5407,7 +5397,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 48.26 45.7199 0)
+			(at 73.66 45.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5418,7 +5408,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 51.816 44.196 90)
+			(at 77.216 44.196 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5429,7 +5419,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 44.45 0)
+			(at 76.2 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5440,7 +5430,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 50.8 44.45 0)
+			(at 76.2 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5835,7 +5825,7 @@
 				)
 			)
 		)
-		(property "Value" "+12V"
+		(property "Value" "+5V"
 			(at 139.7 32.004 0)
 			(show_name no)
 			(do_not_autoplace no)
