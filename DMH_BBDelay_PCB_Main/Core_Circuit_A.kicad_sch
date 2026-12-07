@@ -16493,7 +16493,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "26fb54d9-048b-4f23-ba3f-d4eff448d613")
 		(property "Reference" "C100"
 			(at 89.662 144.526 0)
@@ -22416,7 +22416,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "801d05b9-0237-4352-86bc-65e04afae6bc")
 		(property "Reference" "#PWR021"
@@ -22762,7 +22762,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "8794b693-c8a8-441d-aec0-fe54016dcb48")
 		(property "Reference" "#PWR0115"
@@ -24768,7 +24768,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a480816b-a87c-4b84-8e24-ecbcae21e238")
 		(property "Reference" "C99"
 			(at 76.962 144.526 0)

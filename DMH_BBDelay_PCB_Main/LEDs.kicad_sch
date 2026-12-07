@@ -2020,7 +2020,7 @@
 		)
 		(uuid "fecbffbf-9c45-4054-b0af-4ec342f50aa1")
 	)
-	(text "Reconfigure this for +5V"
+	(text "Check if thuis should go back to +12V"
 		(exclude_from_sim no)
 		(at 109.22 27.94 0)
 		(effects
