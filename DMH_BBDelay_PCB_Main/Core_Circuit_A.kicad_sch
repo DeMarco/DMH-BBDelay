@@ -24086,7 +24086,7 @@
 				)
 			)
 		)
-		(property "Value" "56k"
+		(property "Value" "14k"
 			(at 152.4 245.872 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26125,7 +26125,7 @@
 				)
 			)
 		)
-		(property "Value" "4k7"
+		(property "Value" "1k"
 			(at 162.56 245.872 90)
 			(show_name no)
 			(do_not_autoplace no)
