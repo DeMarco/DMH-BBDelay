@@ -769,7 +769,7 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "RV13,RV28-30,R41-42,R186,R197,R200,R202-203,R206-209,R231-235,#PWR119,#PWR209,#PWR245,#PWR267-269,#PWR284-286,#PWR309-310,C15,C77,C86-87,C105-107",
+    "used_designators": "#PWR285,#PWR310-311,C108,R235-237,U33",
     "variants": []
   },
   "sheets": [
