@@ -769,7 +769,7 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "C101,C110,C123,R237-242,#PWR320-321,RV36",
+    "used_designators": "RV37,#PWR115,#PWR258,D17-18,R42,R93,C14-15",
     "variants": []
   },
   "sheets": [

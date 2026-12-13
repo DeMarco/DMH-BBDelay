@@ -1944,42 +1944,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(circle
-		(center 90.17 57.15)
-		(radius 3.5921)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "3f75ec11-408e-445d-8315-441737110741")
-	)
-	(circle
-		(center 90.17 120.65)
-		(radius 3.5921)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "96f927c9-7424-4473-8e78-21165fcb6d3d")
-	)
-	(circle
-		(center 204.47 57.15)
-		(radius 3.5921)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "dba499b5-5d8b-44e9-b98f-2548624636ec")
-	)
 	(junction
 		(at 222.25 50.8)
 		(diameter 0)
@@ -3912,7 +3876,7 @@
 	)
 	(global_label "Buff_Clock_A_Inv_m"
 		(shape input)
-		(at 143.51 25.4 180)
+		(at 173.99 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3922,7 +3886,7 @@
 		)
 		(uuid "271ddd7c-6764-4ad9-bc74-a5f86b099164")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.0798 25.4 0)
+			(at 156.2488 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,7 +3924,7 @@
 	)
 	(global_label "Buff_Clock_A_m"
 		(shape input)
-		(at 173.99 66.04 180)
+		(at 143.51 25.4 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3970,7 +3934,7 @@
 		)
 		(uuid "2a5bc54f-9dff-4177-9c14-515faee72f50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 156.2488 66.04 0)
+			(at 122.0798 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4008,7 +3972,7 @@
 	)
 	(global_label "Buff_Clock_A_m"
 		(shape input)
-		(at 175.26 129.54 180)
+		(at 142.24 88.9 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4018,7 +3982,7 @@
 		)
 		(uuid "4459da37-58d8-47db-814d-b84a22564f7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.5188 129.54 0)
+			(at 120.8098 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4128,7 +4092,7 @@
 	)
 	(global_label "Buff_Clock_A_Inv_m"
 		(shape input)
-		(at 142.24 88.9 180)
+		(at 175.26 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4138,7 +4102,7 @@
 		)
 		(uuid "f32f32c3-19e1-455f-a255-d1c1c91f081d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 120.8098 88.9 0)
+			(at 157.5188 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4969,7 +4933,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "68k"
 			(at 92.71 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5545,7 +5509,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "68k"
 			(at 92.71 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8774,7 +8738,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "68k"
 			(at 207.01 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
