@@ -1422,6 +1422,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(circle
+		(center 139.7 60.96)
+		(radius 5.2363)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dde6dd0c-802e-4782-a1b7-826798418261")
+	)
 	(junction
 		(at 114.3 63.5)
 		(diameter 0)
@@ -3581,7 +3593,7 @@
 				)
 			)
 		)
-		(property "Value" "56k"
+		(property "Value" "10k"
 			(at 139.7 60.452 90)
 			(show_name no)
 			(do_not_autoplace no)
