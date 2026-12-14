@@ -6531,6 +6531,18 @@
 		)
 		(uuid "0bf20c97-30c1-4986-904b-16a4c5f9e69d")
 	)
+	(circle
+		(center 327.66 59.69)
+		(radius 5.08)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1f4e12cc-4f7b-4f7c-8ba6-33afe4720704")
+	)
 	(rectangle
 		(start 66.04 157.48)
 		(end 101.6 175.26)
@@ -6636,6 +6648,16 @@
 			)
 		)
 		(uuid "340fd2bd-c6c1-42b2-b22f-48053234e4ac")
+	)
+	(text "Inverted polarity to\naccept +5V from CV jack TN\ninstead of -5V"
+		(exclude_from_sim no)
+		(at 319.024 48.006 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9d78c721-e57f-4dd4-92b2-3d1f0ccb20fc")
 	)
 	(junction
 		(at 381 217.17)
@@ -15256,7 +15278,6 @@
 	(symbol
 		(lib_id "Device:R_Potentiometer_US")
 		(at 327.66 59.69 0)
-		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15266,7 +15287,7 @@
 		(dnp no)
 		(uuid "0ff3ad90-04a2-4424-bb40-33535b75fb33")
 		(property "Reference" "RV20"
-			(at 325.12 60.9601 0)
+			(at 325.12 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15277,7 +15298,7 @@
 			)
 		)
 		(property "Value" "B100k"
-			(at 325.12 58.4201 0)
+			(at 325.12 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15354,7 +15375,7 @@
 			)
 		)
 		(property "Function" "Mix A CV"
-			(at 320.04 63.5 0)
+			(at 320.04 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
