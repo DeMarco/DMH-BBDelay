@@ -2760,6 +2760,12 @@
 		(uuid "881a710f-2809-43d0-8f08-0e5f4e12a003")
 	)
 	(junction
+		(at 233.68 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a413927-2b5b-4167-897d-92ab0dcdd426")
+	)
+	(junction
 		(at 209.55 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3787,6 +3793,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 120.65) (xy 233.68 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cfda6a0-1547-4d90-944c-fac279b0154d")
+	)
+	(wire
+		(pts
 			(xy 233.68 50.8) (xy 241.3 50.8)
 		)
 		(stroke
@@ -4157,6 +4173,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 120.65) (xy 233.68 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b18c07cf-c6af-408b-8ba1-3f6a638d811a")
+	)
+	(wire
+		(pts
 			(xy 90.17 44.45) (xy 90.17 54.61)
 		)
 		(stroke
@@ -4234,6 +4260,16 @@
 			(type default)
 		)
 		(uuid "c06c5e5c-e71d-4467-bd83-cac6b5229c72")
+	)
+	(wire
+		(pts
+			(xy 210.82 120.65) (xy 210.82 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0b29aef-2eec-4de7-8c6b-9e39a53c4b34")
 	)
 	(wire
 		(pts
@@ -4654,6 +4690,16 @@
 			(type default)
 		)
 		(uuid "f91f4ca4-2eeb-466a-9898-85423ff65ce5")
+	)
+	(wire
+		(pts
+			(xy 218.44 120.65) (xy 210.82 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faa173a2-1533-4b0d-bfca-820b1def8b8a")
 	)
 	(wire
 		(pts
@@ -5625,7 +5671,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 212.09 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6093,7 +6139,7 @@
 				)
 			)
 		)
-		(property "Value" "90k9"
+		(property "Value" "10k"
 			(at 222.25 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7314,7 +7360,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 203.2 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7847,6 +7893,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 222.25 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70033781-aee0-4338-87c3-af8bd0397862")
+		(property "Reference" "C127"
+			(at 222.25 114.046 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33pF"
+			(at 222.25 116.586 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 226.06 119.6848 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 222.25 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 222.25 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95cda753-bf05-45ba-81cd-e0fd39849dce")
+		)
+		(pin "2"
+			(uuid "01b06ecd-e314-4f2d-be7b-a388159b7db7")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
+					(reference "C128")
+					(unit 1)
+				)
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
+					(reference "C127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 203.2 133.35 270)
 		(mirror x)
@@ -7868,7 +8007,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 203.2 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8241,7 +8380,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 212.09 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10275,7 +10414,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 222.25 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11722,7 +11861,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 222.25 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
