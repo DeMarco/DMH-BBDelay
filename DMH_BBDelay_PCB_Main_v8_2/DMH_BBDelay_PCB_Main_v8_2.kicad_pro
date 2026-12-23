@@ -769,13 +769,13 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "",
+    "used_designators": "D16-24,#PWR75,#PWR115,#PWR126,#PWR222,#PWR302-309,R227-228,C3-4,C15,C120",
     "variants": []
   },
   "sheets": [
     [
       "58f4306d-5387-4983-bb08-41a2313fd315",
-      "DMH_BBDelay_PCB_Main"
+      "DMH_BBDelay_PCB_Main_v8_2"
     ],
     [
       "ce3fef8b-9f1d-4178-b50b-4a046c030679",
