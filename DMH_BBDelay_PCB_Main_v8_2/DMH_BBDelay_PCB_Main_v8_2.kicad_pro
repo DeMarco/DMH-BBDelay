@@ -555,7 +555,11 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+12V": "rgb(194, 0, 0)",
+      "+5V": "rgb(0, 194, 0)",
+      "-12V": "rgb(0, 0, 194)"
+    },
     "netclass_assignments": {
       "+5V": [
         "Power"
