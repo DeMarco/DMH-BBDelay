@@ -515,6 +515,26 @@
       },
       {
         "bus_width": 12,
+        "line_style": 3,
+        "name": "Clock A",
+        "pcb_color": "rgb(204, 102, 0)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 3,
+        "name": "Clock B",
+        "pcb_color": "rgb(194, 194, 0)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -523,7 +543,7 @@
         "microvia_drill": 0.1,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -540,17 +560,59 @@
       "+5V": [
         "Power"
       ],
+      "Clock_A_Inv_c": [
+        "Clock A"
+      ],
+      "Clock_A_Inv_m": [
+        "Clock A"
+      ],
+      "Clock_A_m": [
+        "Clock A"
+      ],
+      "Clock_B_Inv_c": [
+        "Clock B"
+      ],
+      "Clock_B_Inv_m": [
+        "Clock B"
+      ],
+      "Clock_B_c": [
+        "Clock B"
+      ],
+      "Clock_B_m": [
+        "Clock B"
+      ],
+      "Link_Sw_m": [
+        "Clock B"
+      ],
       "Net-(D1-A)": [
         "Power"
       ],
       "Net-(D1-K)": [
         "Power"
       ],
+      "Net-(D15-A)": [
+        "Clock B"
+      ],
+      "Net-(D15-K)": [
+        "Clock B"
+      ],
+      "Net-(D17-K)": [
+        "Clock A"
+      ],
+      "Net-(D19-K)": [
+        "Clock A"
+      ],
       "Net-(D2-A)": [
         "Power"
       ],
       "Net-(D2-K)": [
         "Power"
+      ],
+      "Net-(D21-K)": [
+        "Clock B"
+      ],
+      "Net-(D23-K)": [
+        "Clock B"
       ],
       "Net-(D3-A)": [
         "Power"
@@ -560,6 +622,30 @@
       ],
       "Net-(D5-A)": [
         "Power"
+      ],
+      "Net-(D6-A)": [
+        "Clock A"
+      ],
+      "Net-(D6-K)": [
+        "Clock A"
+      ],
+      "Net-(U1D-+)": [
+        "Clock A"
+      ],
+      "Net-(U30A--)": [
+        "Clock A"
+      ],
+      "Net-(U30B--)": [
+        "Clock A"
+      ],
+      "Net-(U30C--)": [
+        "Clock B"
+      ],
+      "Net-(U30D--)": [
+        "Clock B"
+      ],
+      "Net-(U5D-+)": [
+        "Clock B"
       ]
     },
     "netclass_patterns": [
@@ -769,7 +855,7 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "D16-24,#PWR75,#PWR115,#PWR126,#PWR222,#PWR302-309,R227-228,C3-4,C15,C120",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
