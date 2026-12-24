@@ -2705,7 +2705,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Alps_RK09L_Double_Vertical"
+		(property "Footprint" "SynthStuff:Potentiometer_Alps_RK09L_Double_Vertical"
 			(at 76.2 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2793,13 +2793,16 @@
 				)
 			)
 		)
-		(property "Function" ""
-			(at 76.2 50.8 0)
+		(property "Function" "Tone"
+			(at 76.2 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+					(italic yes)
 				)
 			)
 		)
