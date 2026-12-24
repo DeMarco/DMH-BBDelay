@@ -14339,7 +14339,7 @@
 	)
 	(global_label "Rng_B_Sw_p4_m"
 		(shape passive)
-		(at 38.1 232.41 180)
+		(at 38.1 242.57 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14349,7 +14349,7 @@
 		)
 		(uuid "005de8ef-c8ff-401f-9d90-908c3cad407a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.9259 232.41 0)
+			(at 20.9259 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14771,7 +14771,7 @@
 	)
 	(global_label "Rng_B_Sw_p4_c"
 		(shape passive)
-		(at 88.9 232.41 180)
+		(at 88.9 242.57 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14781,7 +14781,7 @@
 		)
 		(uuid "275b93ee-0d0d-4fbd-b7ac-5a02a7de28af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.2193 232.41 0)
+			(at 72.3306 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15515,7 +15515,7 @@
 	)
 	(global_label "Link_Sw_m"
 		(shape passive)
-		(at 38.1 234.95 180)
+		(at 38.1 240.03 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15525,7 +15525,7 @@
 		)
 		(uuid "6b3825aa-5740-417e-a586-9ac11f6beb56")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 25.1363 234.95 0)
+			(at 26.1267 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15827,7 +15827,7 @@
 	)
 	(global_label "Clock_B_c"
 		(shape passive)
-		(at 88.9 240.03 180)
+		(at 88.9 237.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15837,7 +15837,7 @@
 		)
 		(uuid "91af26fe-6d95-455b-b495-d794a7acdff7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.5314 240.03 0)
+			(at 73.7592 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15875,7 +15875,7 @@
 	)
 	(global_label "Dry_B_Buff_m"
 		(shape passive)
-		(at 38.1 237.49 180)
+		(at 38.1 234.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15885,7 +15885,7 @@
 		)
 		(uuid "94a4d538-fe1e-443f-8a37-881e19555108")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.4658 237.49 0)
+			(at 25.1363 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15899,7 +15899,7 @@
 	)
 	(global_label "Rng_B_Sw_p3_c"
 		(shape passive)
-		(at 88.9 242.57 180)
+		(at 88.9 232.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15909,7 +15909,7 @@
 		)
 		(uuid "9532f0c9-6d8a-4931-8581-53b61bd55456")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 72.3306 242.57 0)
+			(at 71.2193 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16091,7 +16091,7 @@
 	)
 	(global_label "Link_Sw_c"
 		(shape passive)
-		(at 88.9 234.95 180)
+		(at 88.9 240.03 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16101,7 +16101,7 @@
 		)
 		(uuid "b32ba752-226c-482c-a956-5edbb9c997c9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.6523 234.95 0)
+			(at 77.5314 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16307,7 +16307,7 @@
 	)
 	(global_label "Dry_B_Buff_c"
 		(shape passive)
-		(at 88.9 237.49 180)
+		(at 88.9 234.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16317,7 +16317,7 @@
 		)
 		(uuid "cb34b99c-70ad-424f-862c-093ab4b1d5be")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.7592 237.49 0)
+			(at 77.6523 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16666,7 +16666,7 @@
 	)
 	(global_label "Rng_B_Sw_p3_m"
 		(shape passive)
-		(at 38.1 242.57 180)
+		(at 38.1 232.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16676,7 +16676,7 @@
 		)
 		(uuid "f59f7a55-7cb5-40b9-a214-1e69659d8536")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.9259 242.57 0)
+			(at 20.9259 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16714,7 +16714,7 @@
 	)
 	(global_label "Clock_B_m"
 		(shape passive)
-		(at 38.1 240.03 180)
+		(at 38.1 237.49 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16724,7 +16724,7 @@
 		)
 		(uuid "fa05dba6-46fa-4bec-a319-b32eba4d2a7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.1267 240.03 0)
+			(at 23.4658 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
