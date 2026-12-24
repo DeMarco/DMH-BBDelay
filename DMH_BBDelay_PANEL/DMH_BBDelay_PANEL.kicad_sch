@@ -2428,7 +2428,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Gain"
+		(property "Value" "PP"
 			(at 104.14 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2698,7 +2698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_RK09L"
 			(at 152.4 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2729,6 +2729,38 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Function" ""
+			(at 152.4 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Text 1" "L"
+			(at 152.4 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Text 2" "H"
+			(at 152.4 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -3033,7 +3065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_RD901F"
 			(at 50.8 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3064,6 +3096,38 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Function" ""
+			(at 50.8 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Text 1" "D"
+			(at 50.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Text 2" "W"
+			(at 50.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -4204,7 +4268,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_P110KH1"
+		(property "Footprint" "SynthStuff:Pot_Cutout_Tiny_text_RD901F"
 			(at 50.8 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4235,6 +4299,38 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Function" ""
+			(at 50.8 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Text 1" "D"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Text 2" "W"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"

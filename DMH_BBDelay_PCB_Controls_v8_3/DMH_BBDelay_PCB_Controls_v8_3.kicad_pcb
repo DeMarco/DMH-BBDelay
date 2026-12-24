@@ -203,6 +203,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/67369f0c-200a-46ac-b17d-7a36d0f9bfad")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -430,6 +436,28 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/cc720c1b-1197-4d3e-9549-744268e3a80e")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "10" "9" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "14")
+			)
+			(unit
+				(name "E")
+				(pins "4" "11")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -823,6 +851,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/2a6fd42b-1a82-480e-b76f-2d13a2e18a90")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1040,6 +1074,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/0ff3ad90-04a2-4424-bb40-33535b75fb33")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1481,6 +1521,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/c7bbfd18-512f-496a-baaf-0b75d8b5fc61")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1721,6 +1767,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/8cad80d2-5165-462f-a54b-7f1c9aca45a9")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2004,6 +2056,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/faacae87-d651-479f-8d57-6708a6437239")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2198,6 +2256,14 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/f8a65c72-7e3e-4474-bdb1-85dfc3641193")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "10" "11" "16" "8" "9" "7" "5" "4" "6" "13" "12" "14" "15" "1"
+					"2" "3"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2617,6 +2683,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/eeb441e8-5629-4923-bf8c-3fa8bbefb79c")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2947,6 +3019,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/4dbd541d-53d6-4d12-91cd-5efd57d808c7")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3134,6 +3212,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/a2ec60e5-8133-4ef1-8339-ad9767c535d9")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3328,6 +3412,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/7a155471-dae0-482b-a212-ece645714929")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3542,6 +3632,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/797a532a-9c44-4b3b-98de-a2b55f2f6459")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3883,6 +3979,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/8b8e1adf-8b73-45f5-9951-5e35418128fe")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4213,6 +4315,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/bae48eaa-0051-4d05-8aff-de46d194dfdb")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4427,6 +4535,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/ad0ac02e-26e5-4b04-bafa-cbfd96daadda")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4641,6 +4755,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/3b864c4a-4e49-4ecf-9fde-976eaeefec78")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4868,6 +4988,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/50c7fd9c-b7af-47e0-8fea-886a109eba3b")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5086,6 +5212,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/9dd9d3a1-6762-423e-8a33-e80c2f2cefd5")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5420,6 +5552,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/18c58e92-736e-482b-bc5f-bb963cbce411")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5634,6 +5772,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/b530582d-5613-42dc-8d28-26d0f90fc1b5")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5848,6 +5992,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/16f33389-332f-49c8-b09b-d5ad6ceb2313")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6987,6 +7137,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/8654ffda-746f-456a-8901-6f335f5719c6")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7233,6 +7389,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/1eaec60c-205f-43f7-a1ad-6e12c20272cf")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7451,6 +7613,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/62c631d6-a5b0-421c-b7dc-c7e88f41688a")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7665,6 +7833,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/0fef52cb-c09b-4ca2-8e4b-05a2e3f91a53")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8818,6 +8992,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/84ddc91a-d4e8-431c-aff4-027a820a43ee")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9088,6 +9268,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0ff3ad90-04a2-4424-bb40-33535b75fb33")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9520,6 +9706,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/16e8d339-5279-44e4-9348-02de29aee644")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9787,6 +9979,16 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/ff281b48-f22f-4cd5-9370-6c4117b9e96e")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9991,6 +10193,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/05641e19-5bda-4d31-abe0-c55733857062")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10205,6 +10413,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/e2a13286-126b-4224-943f-6d871fa4a12a")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10419,6 +10633,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/57829779-c43a-4139-a6f9-7c45695c294c")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10633,6 +10853,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/5df262a9-1309-42db-83e3-852cae073c73")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10825,6 +11051,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/c3bd37c4-d10d-4861-bcd2-7857d37b5c85")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11067,6 +11299,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/e93ae0b6-4563-4b52-81de-dbacec601228")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11380,6 +11618,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/3941ce30-5490-474f-90aa-326eaa8de57f")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11598,6 +11842,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/4f57668f-8dc2-4438-a054-a89fbc924a6b")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11812,6 +12062,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/f4e725fc-e324-4f99-82ba-04a724e7ff3d")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12036,9 +12292,31 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x8.7mm*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm* SSOP*5.3x6.2mm*P0.65mm* MSOP*3x3mm*P0.5mm*")
-		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/5b28c902-352f-4154-9022-64f58124e579")
+		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/edf581e3-1be3-4208-9444-777717626988")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "10" "9" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "14")
+			)
+			(unit
+				(name "E")
+				(pins "4" "11")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12432,6 +12710,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/988c8c64-d887-4af0-aa2b-e9bd80565252")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12646,6 +12930,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/3e21b229-b9c2-4998-9c6e-678e63e9b3e4")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12904,6 +13194,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/23e1eb7c-cbc3-4dda-9382-cfef44887258")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13238,6 +13534,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/c9f8bafc-b1e1-4670-aea8-d3d868291ffc")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13522,6 +13824,16 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/bc7f88ad-22e6-48dc-889a-466f61f2d3de")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+			(unit
+				(name "B")
+				(pins "4" "6" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13895,6 +14207,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/02ba3d28-c167-48c3-b033-d4a962309c83")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14198,6 +14516,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/cf9647cd-0ffa-49ce-b643-012d000924f8")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14416,6 +14740,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/7a155471-dae0-482b-a212-ece645714929")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14630,6 +14960,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/57829779-c43a-4139-a6f9-7c45695c294c")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14862,6 +15198,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/e4ceddac-2db0-4dc8-9c69-65c9912ed657")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15113,6 +15455,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/d54e4e5f-c33f-4acf-ae1f-2c89e54c46f9")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15327,6 +15675,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/1181b794-ee88-481e-93ab-86f178e0e0d2")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15541,6 +15895,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/30c36d01-7db9-45b2-87f3-26d5c7f22436")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15811,6 +16171,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/6a8b2c65-b515-4a8b-a58b-5170b5ae9589")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16081,6 +16447,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/8e6c2be9-e4cd-471e-bde3-a452783b1090")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16428,6 +16800,16 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/d1c06216-5235-4689-b619-bc7a70b9f98f")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16632,6 +17014,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/835c3f2f-c63f-4f1f-9b96-18b28c5da10a")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16806,6 +17194,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/3f16b4ee-a781-4ca5-9abf-7e0c4f3530d3")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17020,6 +17414,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/138dfb41-0ad6-4a0b-8ffa-5f7073a4ee2e")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17234,6 +17634,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/4d982cfe-6544-4f36-be9b-c3c4f0411e3e")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17491,6 +17897,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/69654f5c-9808-4253-a788-8593cef0de13")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17932,6 +18344,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/0a5763c9-bd2d-4bab-ab6b-4c4942e6eb4a")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18106,6 +18524,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/e5be48a8-6b9a-4370-a33e-8b21eed5d345")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18320,6 +18744,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/56c7ba8a-201e-478b-8fb1-b8902f33427d")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18534,6 +18964,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/59169113-26db-49af-bdbc-ac33ea051802")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18708,6 +19144,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/534d4e94-cf8a-4abc-9216-aad62120e539")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18882,6 +19324,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/f4e725fc-e324-4f99-82ba-04a724e7ff3d")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19109,6 +19557,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/a473ca39-d297-4d0e-9975-78c68909d5e3")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19375,6 +19829,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/70fddb5f-179b-4f9a-9f03-11d9d9eda23b")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19593,6 +20053,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/230e19b9-3bb5-4eee-b3f5-84889221c083")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19851,6 +20317,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/aec6fbc2-78d8-4895-bf3a-cd52b02a3cf0")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20185,6 +20657,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/b598f7b6-40d2-4d82-b45c-d0f77de582fc")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20412,6 +20890,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/e1fed1a8-0bc4-44d9-9f6a-aa5c9e0414c5")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20649,6 +21133,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/45004daf-0c3b-401b-ae92-c3260728e870")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21161,6 +21651,16 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/c96d1f37-8782-4c84-b7f1-6e7434a2a5d0")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+			(unit
+				(name "B")
+				(pins "4" "6" "5")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21614,6 +22114,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/e993b873-e4b7-4785-9bea-843907a07fce")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21828,6 +22334,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/b9f150fc-c65c-488c-937b-1ccbcabb4e3a")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22002,6 +22514,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0ca2a190-cce6-4b15-bf3d-093dd4ef1beb")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22216,6 +22734,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/c9f8bafc-b1e1-4670-aea8-d3d868291ffc")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22430,6 +22954,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/7bf2cf16-a125-4253-8c83-ad8dfdd3e517")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22716,6 +23246,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/ba889a88-180e-4826-a754-11e766433f7a")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22930,6 +23466,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0bfee799-f39e-489a-a4de-7542724cd1fe")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23187,6 +23729,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/c09cb082-f18e-49c3-b301-15d4aea19612")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23628,6 +24176,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/0ca2a190-cce6-4b15-bf3d-093dd4ef1beb")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23855,6 +24409,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/959bc043-c920-49b9-961d-fc6b79a48ac5")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24154,6 +24714,28 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/cc720c1b-1197-4d3e-9549-744268e3a80e")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+			(unit
+				(name "B")
+				(pins "5" "6" "7")
+			)
+			(unit
+				(name "C")
+				(pins "10" "9" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "14")
+			)
+			(unit
+				(name "E")
+				(pins "4" "11")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24547,6 +25129,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/9222fd3c-4107-4b05-8794-43c30c3e7de3")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24761,6 +25349,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/040de0ef-ff22-4a34-8342-47b5a205e6f0")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24975,6 +25569,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/4edef7cc-7cae-4662-b1ae-93b6d1c32c51")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25189,6 +25789,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/18c58e92-736e-482b-bc5f-bb963cbce411")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25416,6 +26022,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/a473ca39-d297-4d0e-9975-78c68909d5e3")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25630,6 +26242,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/dfeec736-40d1-4695-8aab-8c2240f27e0c")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25850,6 +26468,16 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/57fefac4-61ca-4e2d-9e2e-5b4ef8f71808")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -26054,6 +26682,14 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/1171f511-06ea-4eb0-806e-74bb4f936957")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "10" "11" "16" "8" "9" "7" "5" "4" "6" "13" "12" "14" "15" "1"
+					"2" "3"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26517,6 +27153,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/23e1eb7c-cbc3-4dda-9382-cfef44887258")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26851,6 +27493,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/cf94a166-6c6c-4a43-87f0-aeb13870dc52")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27043,6 +27691,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/3cc7efa9-1888-44c8-ae3a-11d45cd497d5")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27294,6 +27948,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/b530582d-5613-42dc-8d28-26d0f90fc1b5")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27508,6 +28168,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/df0a9f80-2eb6-43bb-8ee9-b805e8e9448a")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27778,6 +28444,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/0bfee799-f39e-489a-a4de-7542724cd1fe")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27992,6 +28664,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/9222fd3c-4107-4b05-8794-43c30c3e7de3")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28250,6 +28928,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/9dd9d3a1-6762-423e-8a33-e80c2f2cefd5")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28627,6 +29311,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/0d8c3b1f-cf3f-48a9-a125-ca5802d6c9fd")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29068,6 +29758,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/a00e76c8-621c-4b11-b5c8-e97a3bf4ea26")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29282,6 +29978,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/0ee09187-9d74-4a36-a2db-53a36ff0e7c2")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29509,6 +30211,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/b71aeb51-9fa9-4698-90fd-2fc527a5efdf")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29703,6 +30411,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/3e21b229-b9c2-4998-9c6e-678e63e9b3e4")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29917,6 +30631,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/7a3df485-35e1-46fc-9c0d-f6dfe0fefd7a")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30175,6 +30895,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/aec6fbc2-78d8-4895-bf3a-cd52b02a3cf0")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30509,6 +31235,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/7df49ff2-a59b-4116-8073-85ab27a31ed7")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30779,6 +31511,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/3452a0bb-501e-4fe0-8648-bd7c9f5f1cba")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30993,6 +31731,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/f680b7ff-b84a-4ba1-adc1-6046d70807e5")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31173,6 +31917,16 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/99a94091-8637-4d7a-98a7-e01467ed1f28")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -31377,6 +32131,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/4dd246da-487c-417f-a753-efffeac1957b")
 		(sheetname "/Core Circuit B/")
 		(sheetfile "Core_Circuit_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31591,6 +32351,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/eb69b181-d8bc-4e10-9928-7a4f7199d6af/f76c55e2-f6cf-43d7-bfb0-cb500bda422c")
 		(sheetname "/Core Circuit A/Tone Control A/")
 		(sheetfile "Tone_Control_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31805,6 +32571,12 @@
 		(path "/7ad2d702-dfb7-4d49-a82d-34430dd5948f/4dd246da-487c-417f-a753-efffeac1957b")
 		(sheetname "/Core Circuit A/")
 		(sheetfile "Core_Circuit_A.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32019,6 +32791,12 @@
 		(path "/53120047-129a-4e0f-876f-6cafa2f18733/0b9d8cb9-68a9-4048-b070-e369885a0712/9c6cf1b8-e1c6-4bb5-9338-779e57c1db04")
 		(sheetname "/Core Circuit B/Tone Control B/")
 		(sheetfile "Tone_Control_B.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32233,6 +33011,12 @@
 		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/6a79da74-2491-4e26-a37b-41f490222f5c")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32407,6 +33191,12 @@
 		(path "/d7d04bde-8027-4a64-bc5f-eff78ea7dc9f/817366ca-629c-4f27-bc28-60d3929584af")
 		(sheetname "/LEDs/")
 		(sheetfile "LEDs.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
