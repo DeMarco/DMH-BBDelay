@@ -570,6 +570,9 @@
       "Clock_A_Inv_m": [
         "Clock A"
       ],
+      "Clock_A_c": [
+        "Clock A"
+      ],
       "Clock_A_m": [
         "Clock A"
       ],
@@ -583,6 +586,9 @@
         "Clock B"
       ],
       "Clock_B_m": [
+        "Clock B"
+      ],
+      "Link_Sw_c": [
         "Clock B"
       ],
       "Link_Sw_m": [
