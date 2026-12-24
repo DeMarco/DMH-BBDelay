@@ -17089,7 +17089,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ff3ad90-04a2-4424-bb40-33535b75fb33")
@@ -18282,28 +18282,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "2181f009-8346-4b9e-9933-1a09e48f48f5")
+			(uuid "2181f009-8346-4b9e-9933-1a09e48f48f6")
 		)
 		(pin "7"
-			(uuid "c8affc76-c1b7-44d7-9d04-c4f65df6e8c3")
+			(uuid "c8affc76-c1b7-44d7-9d04-c4f65df6e8c4")
 		)
 		(pin "6"
-			(uuid "8d8c502a-2413-4bfe-a582-07a230fb7329")
+			(uuid "8d8c502a-2413-4bfe-a582-07a230fb732a")
 		)
 		(pin "4"
-			(uuid "72eea1e0-72d7-423b-943c-c9f8afc59be4")
+			(uuid "72eea1e0-72d7-423b-943c-c9f8afc59be5")
 		)
 		(pin "8"
-			(uuid "23fcf517-82e2-4660-b417-85ef8e1fa197")
+			(uuid "23fcf517-82e2-4660-b417-85ef8e1fa198")
 		)
 		(pin "1"
-			(uuid "b2df497e-b630-4484-b3f2-e2c006b9709b")
+			(uuid "b2df497e-b630-4484-b3f2-e2c006b9709c")
 		)
 		(pin "3"
-			(uuid "7fdf55f6-8eb0-418a-bfee-3b4cc9bbb53d")
+			(uuid "7fdf55f6-8eb0-418a-bfee-3b4cc9bbb53e")
 		)
 		(pin "2"
-			(uuid "69d86179-d174-406a-bf03-561be7fcbf9b")
+			(uuid "69d86179-d174-406a-bf03-561be7fcbf9c")
 		)
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
@@ -20935,7 +20935,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -24511,7 +24511,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -25835,7 +25835,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a155471-dae0-482b-a212-ece645714929")
@@ -29441,7 +29441,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aec6fbc2-78d8-4895-bf3a-cd52b02a3cf0")
@@ -30672,28 +30672,28 @@
 			)
 		)
 		(pin "5"
-			(uuid "2181f009-8346-4b9e-9933-1a09e48f48f5")
+			(uuid "2181f009-8346-4b9e-9933-1a09e48f48f7")
 		)
 		(pin "7"
-			(uuid "c8affc76-c1b7-44d7-9d04-c4f65df6e8c3")
+			(uuid "c8affc76-c1b7-44d7-9d04-c4f65df6e8c5")
 		)
 		(pin "6"
-			(uuid "8d8c502a-2413-4bfe-a582-07a230fb7329")
+			(uuid "8d8c502a-2413-4bfe-a582-07a230fb732b")
 		)
 		(pin "4"
-			(uuid "72eea1e0-72d7-423b-943c-c9f8afc59be4")
+			(uuid "72eea1e0-72d7-423b-943c-c9f8afc59be6")
 		)
 		(pin "8"
-			(uuid "23fcf517-82e2-4660-b417-85ef8e1fa197")
+			(uuid "23fcf517-82e2-4660-b417-85ef8e1fa199")
 		)
 		(pin "1"
-			(uuid "b2df497e-b630-4484-b3f2-e2c006b9709b")
+			(uuid "b2df497e-b630-4484-b3f2-e2c006b9709d")
 		)
 		(pin "3"
-			(uuid "7fdf55f6-8eb0-418a-bfee-3b4cc9bbb53d")
+			(uuid "7fdf55f6-8eb0-418a-bfee-3b4cc9bbb53f")
 		)
 		(pin "2"
-			(uuid "69d86179-d174-406a-bf03-561be7fcbf9b")
+			(uuid "69d86179-d174-406a-bf03-561be7fcbf9d")
 		)
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
@@ -31332,7 +31332,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
