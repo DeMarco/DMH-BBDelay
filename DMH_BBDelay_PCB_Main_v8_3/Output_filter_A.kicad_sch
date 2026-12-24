@@ -1530,7 +1530,7 @@
 		(lib_id "Amplifier_Operational:TL074")
 		(at 139.7 83.82 0)
 		(mirror x)
-		(unit 4)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1591,6 +1591,16 @@
 				)
 			)
 		)
+		(property "Function" ""
+			(at 139.7 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "0812f9d0-07c5-475c-8aea-6c8e73f45d4d")
 		)
@@ -1637,7 +1647,7 @@
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/0bc6b9e8-2a23-483c-9bc6-99b99ebe2845"
 					(reference "U2")
-					(unit 4)
+					(unit 2)
 				)
 			)
 		)

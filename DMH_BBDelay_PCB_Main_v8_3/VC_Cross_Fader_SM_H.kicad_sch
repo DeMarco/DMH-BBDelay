@@ -2652,6 +2652,12 @@
 		(uuid "1ba2ff8c-eea5-4729-afa3-0d6cca91ed31")
 	)
 	(junction
+		(at 233.68 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c15de3c-216b-402d-bd64-d4bdeae3ac1f")
+	)
+	(junction
 		(at 25.4 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2897,6 +2903,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 121.92) (xy 233.68 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a3afcce-e82c-4aca-9f75-afae8371aa26")
+	)
+	(wire
+		(pts
 			(xy 63.5 228.6) (xy 63.5 229.87)
 		)
 		(stroke
@@ -3124,6 +3140,26 @@
 			(type default)
 		)
 		(uuid "1ec7e1f5-8d00-43a0-b30e-e94209652616")
+	)
+	(wire
+		(pts
+			(xy 233.68 121.92) (xy 233.68 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20169d54-2290-4255-ab8d-f61eb33f1147")
+	)
+	(wire
+		(pts
+			(xy 210.82 121.92) (xy 210.82 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d77786-ad38-49ca-99e5-b5dbbce1efd6")
 	)
 	(wire
 		(pts
@@ -3964,6 +4000,16 @@
 			(type default)
 		)
 		(uuid "9b110452-0859-465f-a7ea-c7bec336fc94")
+	)
+	(wire
+		(pts
+			(xy 218.44 121.92) (xy 210.82 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bb603d0-38ba-4a70-8114-c3c6aecabfaf")
 	)
 	(wire
 		(pts
@@ -4946,7 +4992,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00f2d24d-75e0-44a4-bc1e-2e83f1bbddb5")
-		(property "Reference" "U13"
+		(property "Reference" "U8"
 			(at 26.67 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5046,11 +5092,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U14")
+					(reference "U28")
 					(unit 5)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U13")
+					(reference "U8")
 					(unit 5)
 				)
 			)
@@ -5625,7 +5671,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 212.09 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5887,7 +5933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22b1163d-ee92-4538-9466-feab4d4016af")
-		(property "Reference" "U12"
+		(property "Reference" "U9"
 			(at 101.6 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5967,11 +6013,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U15")
+					(reference "U29")
 					(unit 2)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U12")
+					(reference "U9")
 					(unit 2)
 				)
 			)
@@ -6093,7 +6139,7 @@
 				)
 			)
 		)
-		(property "Value" "82k"
+		(property "Value" "10k"
 			(at 222.25 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7314,7 +7360,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 203.2 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7868,7 +7914,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "10k"
 			(at 203.2 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8110,7 +8156,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78bcbb75-8087-4fc2-a35c-89963007be57")
-		(property "Reference" "U13"
+		(property "Reference" "U8"
 			(at 114.3 276.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8208,11 +8254,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U14")
+					(reference "U28")
 					(unit 1)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U13")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -8241,7 +8287,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 212.09 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8419,7 +8465,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d7c03ea-5839-45dd-8be9-11fc2b140735")
-		(property "Reference" "U13"
+		(property "Reference" "U8"
 			(at 114.3 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8517,11 +8563,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U14")
+					(reference "U28")
 					(unit 4)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U13")
+					(reference "U8")
 					(unit 4)
 				)
 			)
@@ -8923,7 +8969,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e36dad4-a98a-4304-a610-300f27005767")
-		(property "Reference" "U12"
+		(property "Reference" "U9"
 			(at 64.77 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9005,11 +9051,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U15")
+					(reference "U29")
 					(unit 3)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U12")
+					(reference "U9")
 					(unit 3)
 				)
 			)
@@ -9195,7 +9241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f9a044a-6823-4a2c-8673-cd019fcbc124")
-		(property "Reference" "U12"
+		(property "Reference" "U9"
 			(at 222.25 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9275,11 +9321,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U15")
+					(reference "U29")
 					(unit 1)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U12")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -10275,7 +10321,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 222.25 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10605,7 +10651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc8d2498-b1b0-4bb6-80b2-0473351cd4a1")
-		(property "Reference" "U13"
+		(property "Reference" "U8"
 			(at 222.25 200.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10703,11 +10749,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U14")
+					(reference "U28")
 					(unit 2)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U13")
+					(reference "U8")
 					(unit 2)
 				)
 			)
@@ -11353,6 +11399,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 222.25 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2a7d544-41fe-49db-98b2-d2b03b461027")
+		(property "Reference" "C101"
+			(at 222.25 115.316 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33pF"
+			(at 222.25 117.856 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm"
+			(at 226.06 120.9548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 222.25 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 222.25 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "593983ad-3b18-466a-9530-a7c80f68729a")
+		)
+		(pin "2"
+			(uuid "f8f7f91b-4939-41fd-af37-6282bd686156")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
+					(reference "C102")
+					(unit 1)
+				)
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
+					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 190.5 95.25 180)
 		(unit 1)
@@ -11722,7 +11861,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "90k9"
 			(at 222.25 173.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11888,7 +12027,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec71a031-bf0e-4681-9bf0-b1c1ec66d3dc")
-		(property "Reference" "U13"
+		(property "Reference" "U8"
 			(at 222.25 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11986,11 +12125,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U14")
+					(reference "U28")
 					(unit 3)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/28bd5498-2c36-4058-8e7b-c0c640e09451"
-					(reference "U13")
+					(reference "U8")
 					(unit 3)
 				)
 			)

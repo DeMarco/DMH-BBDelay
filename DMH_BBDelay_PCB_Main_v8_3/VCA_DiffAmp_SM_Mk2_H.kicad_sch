@@ -4436,7 +4436,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63580410-4c18-4ba8-8d8e-4aa48bf23be9")
-		(property "Reference" "U11"
+		(property "Reference" "U7"
 			(at 204.47 138.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4528,11 +4528,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/3af47fcf-f8fc-4281-9243-bf2820b35fa1"
-					(reference "U16")
+					(reference "U27")
 					(unit 3)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/3af47fcf-f8fc-4281-9243-bf2820b35fa1"
-					(reference "U11")
+					(reference "U7")
 					(unit 3)
 				)
 			)
@@ -5107,7 +5107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97588860-d277-4c25-8ed9-c25449dd1322")
-		(property "Reference" "U11"
+		(property "Reference" "U7"
 			(at 222.25 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5198,11 +5198,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/3af47fcf-f8fc-4281-9243-bf2820b35fa1"
-					(reference "U16")
+					(reference "U27")
 					(unit 2)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/3af47fcf-f8fc-4281-9243-bf2820b35fa1"
-					(reference "U11")
+					(reference "U7")
 					(unit 2)
 				)
 			)
@@ -6268,7 +6268,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d88648e0-3d7a-40cf-8930-c5eeaabeb57b")
-		(property "Reference" "U11"
+		(property "Reference" "U7"
 			(at 125.73 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6359,11 +6359,11 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/3af47fcf-f8fc-4281-9243-bf2820b35fa1"
-					(reference "U16")
+					(reference "U27")
 					(unit 1)
 				)
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f/3af47fcf-f8fc-4281-9243-bf2820b35fa1"
-					(reference "U11")
+					(reference "U7")
 					(unit 1)
 				)
 			)

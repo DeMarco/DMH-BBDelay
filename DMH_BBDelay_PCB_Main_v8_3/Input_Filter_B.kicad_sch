@@ -1857,7 +1857,7 @@
 		(lib_id "Amplifier_Operational:TL074")
 		(at 165.1 66.04 0)
 		(mirror x)
-		(unit 4)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1964,7 +1964,7 @@
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/9104bdbd-0802-4c59-bf61-2977ca5bff15"
 					(reference "U21")
-					(unit 4)
+					(unit 1)
 				)
 			)
 		)

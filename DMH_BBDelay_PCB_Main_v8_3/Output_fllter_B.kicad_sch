@@ -1847,7 +1847,7 @@
 		(lib_id "Amplifier_Operational:TL074")
 		(at 139.7 83.82 0)
 		(mirror x)
-		(unit 4)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1855,7 +1855,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "616e0017-344c-4215-81b9-84c619404f76")
-		(property "Reference" "U6"
+		(property "Reference" "U22"
 			(at 139.7 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1900,6 +1900,16 @@
 		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
 			(at 139.7 83.82 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 139.7 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1953,8 +1963,8 @@
 		(instances
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/53120047-129a-4e0f-876f-6cafa2f18733/b220cd30-3d79-47df-ac4c-a5efb41766f0"
-					(reference "U6")
-					(unit 4)
+					(reference "U22")
+					(unit 2)
 				)
 			)
 		)

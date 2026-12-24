@@ -636,6 +636,18 @@
       "Net-(U1D-+)": [
         "Clock A"
       ],
+      "Net-(U22C-+)": [
+        "Clock B"
+      ],
+      "Net-(U24A--)": [
+        "Clock B"
+      ],
+      "Net-(U24B--)": [
+        "Clock B"
+      ],
+      "Net-(U2C-+)": [
+        "Clock A"
+      ],
       "Net-(U30A--)": [
         "Clock A"
       ],
@@ -647,6 +659,12 @@
       ],
       "Net-(U30D--)": [
         "Clock B"
+      ],
+      "Net-(U4A--)": [
+        "Clock A"
+      ],
+      "Net-(U4B--)": [
+        "Clock A"
       ],
       "Net-(U5D-+)": [
         "Clock B"
@@ -859,13 +877,13 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U4,U15,U17,U35,C61-62,C65,C67,C99-102,D9-10,D13-14,#PWR67-68,#PWR128-129,#PWR188,#PWR224,#PWR230",
     "variants": []
   },
   "sheets": [
     [
       "58f4306d-5387-4983-bb08-41a2313fd315",
-      "DMH_BBDelay_PCB_Main_v8_2"
+      "DMH_BBDelay_PCB_Main_v8_3"
     ],
     [
       "ce3fef8b-9f1d-4178-b50b-4a046c030679",
