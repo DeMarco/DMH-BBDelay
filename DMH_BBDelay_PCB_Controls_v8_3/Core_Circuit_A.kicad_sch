@@ -30023,7 +30023,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 280.67 189.23 180)
-		(unit 2)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30140,7 +30140,7 @@
 			(project "DMH_BBDelay_PCB_Controls_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f"
 					(reference "U3")
-					(unit 2)
+					(unit 3)
 				)
 			)
 		)
@@ -31341,7 +31341,7 @@
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 247.65 181.61 180)
-		(unit 1)
+		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -31458,7 +31458,7 @@
 			(project "DMH_BBDelay_PCB_Controls_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/7ad2d702-dfb7-4d49-a82d-34430dd5948f"
 					(reference "U3")
-					(unit 1)
+					(unit 4)
 				)
 			)
 		)
