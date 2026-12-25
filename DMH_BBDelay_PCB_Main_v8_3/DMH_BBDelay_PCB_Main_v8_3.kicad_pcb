@@ -43149,7 +43149,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "9f64d9a8-a95b-43ab-a27d-eebe88be34ad")
-		(at 147 161)
+		(at 147 162)
 		(descr "Through hole straight pin header, 1x08, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x08 2.54mm single row")
 		(property "Reference" "J32"
@@ -62200,7 +62200,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "ebe6e3d1-e708-4217-8409-002fc871e57f")
-		(at 53 161)
+		(at 53 162)
 		(descr "Through hole straight pin header, 1x08, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x08 2.54mm single row")
 		(property "Reference" "J28"

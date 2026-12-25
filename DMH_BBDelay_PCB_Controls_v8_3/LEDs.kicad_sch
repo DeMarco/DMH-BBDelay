@@ -3776,7 +3776,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4020"
+		(property "Value" "CD4020"
 			(at 55.4833 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6837,7 +6837,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4020"
+		(property "Value" "CD4020"
 			(at 169.7833 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
