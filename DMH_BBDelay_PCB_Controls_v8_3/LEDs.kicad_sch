@@ -3899,7 +3899,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LED_Dual_AKA"
+		(property "Value" "LED_AKA"
 			(at 134.112 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6672,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LED_Dual_AKA"
+		(property "Value" "LED_AKA"
 			(at 248.412 132.08 90)
 			(show_name no)
 			(do_not_autoplace no)
