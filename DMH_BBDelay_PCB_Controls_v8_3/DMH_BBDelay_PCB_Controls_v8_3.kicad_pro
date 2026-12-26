@@ -564,6 +564,16 @@
       },
       {
         "bus_width": 12,
+        "line_style": 1,
+        "name": "Audio",
+        "pcb_color": "rgb(194, 0, 194)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
         "clearance": 0.5,
         "diff_pair_gap": 0.245,
         "diff_pair_width": 0.2,
@@ -572,7 +582,7 @@
         "microvia_drill": 0.1,
         "name": "Clock A",
         "pcb_color": "rgb(204, 102, 0)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1524,
         "tuning_profile": "",
@@ -590,7 +600,7 @@
         "microvia_drill": 0.1,
         "name": "Clock B",
         "pcb_color": "rgb(194, 194, 0)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1524,
         "tuning_profile": "",
@@ -608,7 +618,7 @@
         "microvia_drill": 0.1,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -628,6 +638,15 @@
     "netclass_assignments": {
       "+5V": [
         "Power"
+      ],
+      "/Core Circuit B/VCA_FB_B/Signal_Out": [
+        "Audio"
+      ],
+      "BBD_B_In_m": [
+        "Audio"
+      ],
+      "B_In_m": [
+        "Audio"
       ],
       "Clock_A_Inv_c": [
         "Clock A"
@@ -652,6 +671,24 @@
       ],
       "Clock_B_m": [
         "Clock B"
+      ],
+      "Dry_A_Buff_c": [
+        "Audio"
+      ],
+      "Dry_B_Buff_Sw_m": [
+        "Audio"
+      ],
+      "Dry_B_Buff_c": [
+        "Audio"
+      ],
+      "Dry_B_Buff_m": [
+        "Audio"
+      ],
+      "IF_B_In_m": [
+        "Audio"
+      ],
+      "IF_B_Out_m": [
+        "Audio"
       ],
       "Link_Sw_c": [
         "Clock B"
@@ -707,6 +744,15 @@
       "Net-(U1D-+)": [
         "Clock A"
       ],
+      "Net-(U21B--)": [
+        "Audio"
+      ],
+      "Net-(U21C-+)": [
+        "Audio"
+      ],
+      "Net-(U21D--)": [
+        "Audio"
+      ],
       "Net-(U22C-+)": [
         "Clock B"
       ],
@@ -731,6 +777,9 @@
       "Net-(U30D--)": [
         "Clock B"
       ],
+      "Net-(U31-In)": [
+        "Audio"
+      ],
       "Net-(U4A--)": [
         "Clock A"
       ],
@@ -739,6 +788,24 @@
       ],
       "Net-(U5D-+)": [
         "Clock B"
+      ],
+      "PP_Sw_p2_c": [
+        "Audio"
+      ],
+      "PP_Sw_p2_m": [
+        "Audio"
+      ],
+      "Wet_B_Out_c": [
+        "Audio"
+      ],
+      "Wet_B_Out_m": [
+        "Audio"
+      ],
+      "Wet_B_TC_Out_c": [
+        "Audio"
+      ],
+      "Wet_B_TC_Out_m": [
+        "Audio"
       ]
     },
     "netclass_patterns": [
@@ -948,7 +1015,7 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "J26-27,J30-31,J42-45,#PWR213-214,#PWR313-314",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

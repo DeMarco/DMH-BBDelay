@@ -8612,7 +8612,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 22.86) (xy 66.04 22.86)
+			(xy 62.23 22.86) (xy 66.04 22.86)
 		)
 		(stroke
 			(width 0)
@@ -9402,7 +9402,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 27.94) (xy 35.56 27.94)
+			(xy 33.02 27.94) (xy 35.56 27.94)
 		)
 		(stroke
 			(width 0)
@@ -11052,7 +11052,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 83.82) (xy 34.29 83.82)
+			(xy 31.75 83.82) (xy 34.29 83.82)
 		)
 		(stroke
 			(width 0)
@@ -11302,7 +11302,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 25.4) (xy 46.99 25.4)
+			(xy 45.72 25.4) (xy 48.26 25.4)
 		)
 		(stroke
 			(width 0)
@@ -11329,16 +11329,6 @@
 			(type default)
 		)
 		(uuid "7d210430-13a0-4dbf-8436-c890f6288e3d")
-	)
-	(wire
-		(pts
-			(xy 68.58 20.32) (xy 68.58 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d22ae82-73f2-44c0-9347-8b0ecf141f92")
 	)
 	(wire
 		(pts
@@ -11639,6 +11629,16 @@
 			(type default)
 		)
 		(uuid "8c34ab50-a852-4822-8bdc-5b0e6579ce01")
+	)
+	(wire
+		(pts
+			(xy 68.58 20.32) (xy 68.58 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c68566b-b9c9-4f52-af1c-17fe69a687aa")
 	)
 	(wire
 		(pts
@@ -12112,7 +12112,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 73.66) (xy 29.21 73.66)
+			(xy 43.18 73.66) (xy 27.94 73.66)
 		)
 		(stroke
 			(width 0)
@@ -13212,7 +13212,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 22.86) (xy 35.56 22.86)
+			(xy 33.02 22.86) (xy 35.56 22.86)
 		)
 		(stroke
 			(width 0)
@@ -14642,7 +14642,7 @@
 	)
 	(global_label "PP_Sw_p2_m"
 		(shape input)
-		(at 60.96 22.86 180)
+		(at 62.23 22.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14652,7 +14652,7 @@
 		)
 		(uuid "00fd0305-6129-41b6-86a0-f7667f1b07cc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 45.9402 22.86 0)
+			(at 47.2102 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14858,7 +14858,7 @@
 	)
 	(global_label "PP_Sw_p2_c"
 		(shape output)
-		(at 46.99 25.4 0)
+		(at 48.26 25.4 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14868,7 +14868,7 @@
 		)
 		(uuid "17736841-8ad5-4327-9ed9-5073b83ca544")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 61.4051 25.4 0)
+			(at 62.6751 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15338,7 +15338,7 @@
 	)
 	(global_label "Dry_A_Buff_c"
 		(shape input)
-		(at 34.29 27.94 180)
+		(at 33.02 27.94 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15348,7 +15348,7 @@
 		)
 		(uuid "42023e24-96c5-4d8e-8a9b-3f2ef5233a61")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.3306 27.94 0)
+			(at 18.0606 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15722,7 +15722,7 @@
 	)
 	(global_label "Dry_B_Buff_m"
 		(shape output)
-		(at 29.21 73.66 180)
+		(at 27.94 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15732,7 +15732,7 @@
 		)
 		(uuid "68aea1d6-8fca-4af1-8384-3252820451d1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.4645 73.66 0)
+			(at 12.1945 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16370,7 +16370,7 @@
 	)
 	(global_label "Dry_B_Buff_c"
 		(shape input)
-		(at 34.29 22.86 180)
+		(at 33.02 22.86 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16380,7 +16380,7 @@
 		)
 		(uuid "b4177ab9-8991-45d8-af77-bf92c90a6de3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.1492 22.86 0)
+			(at 17.8792 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17041,7 +17041,7 @@
 	)
 	(global_label "Dry_B_Buff_Sw_m"
 		(shape input)
-		(at 33.02 83.82 180)
+		(at 31.75 83.82 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17051,7 +17051,7 @@
 		)
 		(uuid "fada369a-312f-4482-b162-6df45bbaa541")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.7669 83.82 0)
+			(at 12.4969 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17113,6 +17113,43 @@
 	)
 	(netclass_flag ""
 		(length 2.54)
+		(shape rectangle)
+		(at 95.25 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b02678e-71a5-4960-95c3-81a340f6430b")
+		(property "Net Class" "Audio"
+			(at 96.4565 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 99.06 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
 		(shape diamond)
 		(at 102.87 118.11 0)
 		(fields_autoplaced yes)
@@ -17138,6 +17175,80 @@
 		)
 		(property "Component Class" ""
 			(at 143.51 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 114.3 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a6248b4-b4b8-4276-ac25-9713170b1206")
+		(property "Net Class" "Audio"
+			(at 115.5065 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 118.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 34.29 27.94 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22cb43a3-b922-4e47-a532-8245cd4d559e")
+		(property "Net Class" "Audio"
+			(at 35.4965 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 38.1 -16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17187,6 +17298,154 @@
 	)
 	(netclass_flag ""
 		(length 2.54)
+		(shape rectangle)
+		(at 68.58 49.53 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b9c237d-295a-40a2-a355-c684096e20bf")
+		(property "Net Class" "Audio"
+			(at 71.12 48.3235 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 72.39 5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 33.02 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2efa41a3-4305-4c58-9114-1aff895fbf29")
+		(property "Net Class" "Audio"
+			(at 34.2265 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 36.83 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 373.38 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f26d9ad-444a-4251-8348-e85302d3a9a2")
+		(property "Net Class" "Audio"
+			(at 374.5865 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 377.19 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 66.04 17.78 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3511bfea-bde9-4ca0-8143-1d0f086fea70")
+		(property "Net Class" "Audio"
+			(at 67.2465 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 69.85 -26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
 		(shape diamond)
 		(at 241.3 123.19 0)
 		(fields_autoplaced yes)
@@ -17212,6 +17471,43 @@
 		)
 		(property "Component Class" ""
 			(at 281.94 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 25.4 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "410964fc-26b0-4467-8739-aa9cfac2093b")
+		(property "Net Class" "Audio"
+			(at 26.6065 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 29.21 7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17261,6 +17557,117 @@
 	)
 	(netclass_flag ""
 		(length 2.54)
+		(shape rectangle)
+		(at 373.38 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "510032d8-dfc2-4281-9eaa-29de9b58dfcb")
+		(property "Net Class" "Audio"
+			(at 374.5865 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 377.19 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 46.99 25.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5160d582-cf8a-4b24-b157-782723ac19e7")
+		(property "Net Class" "Audio"
+			(at 48.1965 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 50.8 -19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 34.29 22.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6142a8e9-dcc4-4ba2-b807-589e145c8fc0")
+		(property "Net Class" "Audio"
+			(at 35.4965 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 38.1 -21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
 		(shape diamond)
 		(at 105.41 109.22 0)
 		(fields_autoplaced yes)
@@ -17298,6 +17705,43 @@
 	)
 	(netclass_flag ""
 		(length 2.54)
+		(shape rectangle)
+		(at 44.45 83.82 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69540e85-22ea-4e48-8e18-2ee35e88509d")
+		(property "Net Class" "Audio"
+			(at 45.6565 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 48.26 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
 		(shape diamond)
 		(at 123.19 128.27 180)
 		(fields_autoplaced yes)
@@ -17323,6 +17767,117 @@
 		)
 		(property "Component Class" ""
 			(at 163.83 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 38.1 52.07 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac9fdea4-7fc5-4534-94c8-53478ea7ace2")
+		(property "Net Class" "Audio"
+			(at 39.3065 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 41.91 7.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 127 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b01c4656-c93f-42a1-89c6-8131113c8694")
+		(property "Net Class" "Audio"
+			(at 128.2065 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 130.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 100.33 64.77 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b09c0a56-df61-4b80-83e5-2184a84cc254")
+		(property "Net Class" "Audio"
+			(at 101.5365 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 104.14 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17397,6 +17952,117 @@
 		)
 		(property "Component Class" ""
 			(at 205.74 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 349.25 105.41 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c63c7b01-727f-4c7a-917e-990d62c8ffe8")
+		(property "Net Class" "Audio"
+			(at 350.4565 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 353.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 58.42 49.53 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d9476a66-1f4a-45a8-a111-e0f87f3515b8")
+		(property "Net Class" "Audio"
+			(at 60.96 48.3235 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 62.23 5.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 349.25 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e52c7a6a-08ad-40df-8702-f915b66c8bb3")
+		(property "Net Class" "Audio"
+			(at 350.4565 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 353.06 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17515,6 +18181,43 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape rectangle)
+		(at 71.12 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f87646ee-8fb6-4e1f-a0c7-b0f456b2a4d6")
+		(property "Net Class" "Audio"
+			(at 72.3265 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
