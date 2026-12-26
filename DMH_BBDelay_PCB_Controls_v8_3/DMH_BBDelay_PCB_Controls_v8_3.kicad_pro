@@ -564,7 +564,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.5,
         "diff_pair_gap": 0.245,
         "diff_pair_width": 0.2,
         "line_style": 3,
@@ -582,7 +582,7 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.25,
+        "clearance": 0.5,
         "diff_pair_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 3,
