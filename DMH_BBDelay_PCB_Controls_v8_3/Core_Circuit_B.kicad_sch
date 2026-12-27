@@ -14738,7 +14738,7 @@
 	)
 	(global_label "Time_B_CV_Proc_m"
 		(shape passive)
-		(at 38.1 260.35 180)
+		(at 38.1 262.89 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14748,7 +14748,7 @@
 		)
 		(uuid "08cf09c1-a0e7-4b85-b071-2507e33e9370")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.1028 260.35 0)
+			(at 19.4515 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15674,7 +15674,7 @@
 	)
 	(global_label "Time_B_CV_Proc_c"
 		(shape passive)
-		(at 91.44 260.35 180)
+		(at 91.44 262.89 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15684,7 +15684,7 @@
 		)
 		(uuid "646eae2e-f66b-4bde-ad43-cc1809a87884")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.0475 260.35 0)
+			(at 73.3962 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16058,7 +16058,7 @@
 	)
 	(global_label "FB_B_CV_Proc_c"
 		(shape passive)
-		(at 91.44 262.89 180)
+		(at 91.44 260.35 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16068,7 +16068,7 @@
 		)
 		(uuid "8d7a4c38-2ca2-442b-9d39-8ac8d240be7f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.3962 262.89 0)
+			(at 77.0475 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16274,7 +16274,7 @@
 	)
 	(global_label "FB_B_CV_Proc_m"
 		(shape passive)
-		(at 38.1 262.89 180)
+		(at 38.1 260.35 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16284,7 +16284,7 @@
 		)
 		(uuid "a7d17a48-0e4e-4425-887a-ecea3eb6cacf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.4515 262.89 0)
+			(at 23.1028 260.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
