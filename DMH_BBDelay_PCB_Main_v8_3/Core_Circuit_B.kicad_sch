@@ -8027,7 +8027,7 @@
 		(uuid "e22cb672-f384-4353-8cea-1091df9e1cd4")
 	)
 	(no_connect
-		(at 267.97 30.48)
+		(at 266.7 30.48)
 		(uuid "e9e7b65e-f1e9-4788-95b6-41e67b6026c8")
 	)
 	(wire
@@ -11852,7 +11852,7 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 33.02) (xy 279.4 33.02)
+			(xy 276.86 33.02) (xy 279.4 33.02)
 		)
 		(stroke
 			(width 0)
@@ -13282,7 +13282,7 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 43.18) (xy 273.05 43.18)
+			(xy 266.7 43.18) (xy 273.05 43.18)
 		)
 		(stroke
 			(width 0)
@@ -13732,7 +13732,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 35.56) (xy 267.97 35.56)
+			(xy 247.65 35.56) (xy 266.7 35.56)
 		)
 		(stroke
 			(width 0)
@@ -14192,7 +14192,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 40.64) (xy 247.65 40.64)
+			(xy 248.92 40.64) (xy 247.65 40.64)
 		)
 		(stroke
 			(width 0)
@@ -15146,7 +15146,7 @@
 	)
 	(global_label "Rng_B_Sw_p4_m"
 		(shape output)
-		(at 267.97 43.18 180)
+		(at 266.7 43.18 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15156,7 +15156,7 @@
 		)
 		(uuid "2eb4c665-383f-47fb-a8d7-f7e22fe43412")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 249.6846 43.18 0)
+			(at 248.4146 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16514,7 +16514,7 @@
 	)
 	(global_label "Rng_B_Sw_p4_c"
 		(shape input)
-		(at 250.19 40.64 0)
+		(at 248.92 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -16524,7 +16524,7 @@
 		)
 		(uuid "c7a104f4-12de-4a45-977d-32a0824fc2ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.8707 40.64 0)
+			(at 266.6007 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29674,7 +29674,7 @@
 	)
 	(symbol
 		(lib_id "SynthStuff:SW_DPDT_OnOffOn_x2")
-		(at 273.05 33.02 180)
+		(at 271.78 33.02 180)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29684,7 +29684,7 @@
 		(dnp no)
 		(uuid "99a94091-8637-4d7a-98a7-e01467ed1f28")
 		(property "Reference" "SW4"
-			(at 273.05 26.67 0)
+			(at 271.78 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29694,7 +29694,7 @@
 			)
 		)
 		(property "Value" "SW_DPDT_OnOffOn_x2"
-			(at 273.05 24.13 0)
+			(at 271.78 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29705,7 +29705,7 @@
 			)
 		)
 		(property "Footprint" "SynthStuff:Toggle_Switch_2_Poles_TE"
-			(at 273.05 33.02 0)
+			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29716,7 +29716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 33.02 0)
+			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29727,7 +29727,7 @@
 			)
 		)
 		(property "Description" "Switch, dual pole double throw, separate symbols"
-			(at 273.05 33.02 0)
+			(at 271.78 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29738,7 +29738,7 @@
 			)
 		)
 		(property "Function" "Range B"
-			(at 273.05 39.37 0)
+			(at 271.78 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

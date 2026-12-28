@@ -1286,6 +1286,266 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SynthStuff:Conn_01x04_PinHeader"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_PinHeader"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_PinHeader_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Conn_01x04_PinHeader_2_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Conn_01x04_PinHeader_3_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "Conn_01x04_PinHeader_4_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+12V"
 			(power global)
 			(pin_numbers
@@ -1668,6 +1928,46 @@
 		)
 		(uuid "15998e86-1c71-4d34-8ffd-afb170ff8af6")
 	)
+	(text "TP1"
+		(exclude_from_sim no)
+		(at 194.31 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7c3ff99d-2c47-4fbe-9e4d-cec5f0963b43")
+	)
+	(text "TP4"
+		(exclude_from_sim no)
+		(at 92.71 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "86b61762-b6b1-4871-a5e6-150d8c5ca717")
+	)
+	(text "TP3"
+		(exclude_from_sim no)
+		(at 194.31 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ad17e777-5cf5-4281-80df-af97b10798c6")
+	)
+	(text "TP2"
+		(exclude_from_sim no)
+		(at 92.71 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b46fbc4e-f97c-4e94-9ee8-333f84ccfbec")
+	)
 	(junction
 		(at 50.8 48.26)
 		(diameter 0)
@@ -1693,6 +1993,12 @@
 		(uuid "38fa4436-995f-4aa7-b9c7-eb640f0e6a33")
 	)
 	(junction
+		(at 241.3 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a2eb2fe-5593-4503-896e-fe2d8da3e838")
+	)
+	(junction
 		(at 50.8 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1709,6 +2015,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dc6f050-e148-4e9e-b1dd-181311f96b79")
+	)
+	(junction
+		(at 241.3 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e023e92-c29e-4249-b9f5-0fefde76ae8d")
 	)
 	(junction
 		(at 228.6 74.93)
@@ -1894,6 +2206,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 95.25) (xy 243.84 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13b7a465-b418-437e-b2e0-cfaafc750716")
+	)
+	(wire
+		(pts
 			(xy 228.6 52.07) (xy 241.3 52.07)
 		)
 		(stroke
@@ -1964,6 +2286,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 38.1) (xy 241.3 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bdc1b5c-573a-4f87-abbb-3b8f8239519f")
+	)
+	(wire
+		(pts
 			(xy 87.63 69.85) (xy 87.63 76.2)
 		)
 		(stroke
@@ -2021,6 +2353,36 @@
 			(type default)
 		)
 		(uuid "4a44932a-55e0-4b83-912f-3e373aca846a")
+	)
+	(wire
+		(pts
+			(xy 241.3 88.9) (xy 241.3 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bb4a6b7-7ac9-4449-b22a-cf035c10a442")
+	)
+	(wire
+		(pts
+			(xy 243.84 88.9) (xy 241.3 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bd766c1-99d1-43ad-ac4a-3d59f28ec174")
+	)
+	(wire
+		(pts
+			(xy 241.3 31.75) (xy 241.3 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5219b95d-5cec-4f25-95ab-60a0f0593824")
 	)
 	(wire
 		(pts
@@ -2234,6 +2596,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 38.1) (xy 243.84 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93df489d-fbc6-4fe6-a817-356c93d3bd9c")
+	)
+	(wire
+		(pts
 			(xy 189.23 38.1) (xy 189.23 50.8)
 		)
 		(stroke
@@ -2281,6 +2653,16 @@
 			(type default)
 		)
 		(uuid "ae7d86fc-523e-462e-b9ed-af6002074fd9")
+	)
+	(wire
+		(pts
+			(xy 243.84 31.75) (xy 241.3 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af32921f-fc5e-4833-b164-c07455e5f5b6")
 	)
 	(wire
 		(pts
@@ -2381,6 +2763,16 @@
 			(type default)
 		)
 		(uuid "d69d2176-6693-4fe9-875e-bb9eaba69b85")
+	)
+	(wire
+		(pts
+			(xy 241.3 95.25) (xy 241.3 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8a7dd1b-6ad7-4c2b-934a-678048263453")
 	)
 	(wire
 		(pts
@@ -2934,6 +3326,103 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 248.92 95.25 180)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e2e4617-7f7e-4bbf-8d80-506627bf4ee6")
+		(property "Reference" "J46"
+			(at 248.285 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 248.92 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 248.92 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 248.92 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 248.92 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cf3229b0-c2a5-4025-823a-64b181d021dc")
+		)
+		(pin "2"
+			(uuid "895e370b-5a4f-4206-8521-9121ab772489")
+		)
+		(pin "1"
+			(uuid "976717b5-367a-4d69-94e1-3e45a80c1dba")
+		)
+		(pin "4"
+			(uuid "c53465c9-c1c4-46a4-bef9-88c817063e29")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J46")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer_Trim_US")
 		(at 76.2 76.2 90)
 		(unit 1)
@@ -3056,6 +3545,84 @@
 			(project "DMH_BBDelay_PCB_Main_v8_3"
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
 					(reference "RV4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 241.3 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "21b74eda-51f7-43b7-a360-6bff3a6ad2b7")
+		(property "Reference" "#PWR0316"
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 241.3 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb07c28d-ed6c-4fc2-97d6-84e0e216c7bb")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "#PWR0316")
 					(unit 1)
 				)
 			)
@@ -3760,6 +4327,103 @@
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
 					(reference "R23")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 194.31 38.1 180)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a3fa891-965e-44dd-a441-61d2e0d9a15b")
+		(property "Reference" "J47"
+			(at 193.675 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 194.31 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 194.31 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 194.31 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 194.31 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "07bfe5a5-e6e8-4df5-bc91-f74139c42073")
+		)
+		(pin "2"
+			(uuid "415358c2-8762-4731-ae87-d13433ab087e")
+		)
+		(pin "1"
+			(uuid "976717b5-367a-4d69-94e1-3e45a80c1dbb")
+		)
+		(pin "4"
+			(uuid "c53465c9-c1c4-46a4-bef9-88c817063e2b")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J47")
+					(unit 3)
 				)
 			)
 		)
@@ -4496,6 +5160,190 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 248.92 38.1 180)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7db096ca-48cf-482f-845e-239b05e145ee")
+		(property "Reference" "J47"
+			(at 248.285 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 248.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 248.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 248.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 248.92 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cf3229b0-c2a5-4025-823a-64b181d021df")
+		)
+		(pin "2"
+			(uuid "80fd3990-4131-43d2-b6f5-e2994083e7b1")
+		)
+		(pin "1"
+			(uuid "976717b5-367a-4d69-94e1-3e45a80c1dbc")
+		)
+		(pin "4"
+			(uuid "c53465c9-c1c4-46a4-bef9-88c817063e2c")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J47")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 248.92 88.9 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81e06440-0aa8-4b9e-b66f-78d9d8ab8d87")
+		(property "Reference" "J46"
+			(at 248.285 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 248.92 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 248.92 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 248.92 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cf3229b0-c2a5-4025-823a-64b181d021dd")
+		)
+		(pin "2"
+			(uuid "0d368063-9d20-4142-b095-eccd665722ad")
+		)
+		(pin "1"
+			(uuid "bd322982-ffd5-4333-852f-ddf52f862e2e")
+		)
+		(pin "4"
+			(uuid "c53465c9-c1c4-46a4-bef9-88c817063e2a")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 231.14 63.5 0)
 		(unit 5)
@@ -4772,6 +5620,103 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 194.31 76.2 180)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8df2aa6-2842-4c94-a9de-2864f5ce2da4")
+		(property "Reference" "J46"
+			(at 193.675 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 194.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 194.31 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 194.31 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 194.31 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4c7e01a3-ac23-4d59-b4d7-0b5a0fdcb34d")
+		)
+		(pin "2"
+			(uuid "415358c2-8762-4731-ae87-d13433ab087d")
+		)
+		(pin "1"
+			(uuid "976717b5-367a-4d69-94e1-3e45a80c1db9")
+		)
+		(pin "4"
+			(uuid "c53465c9-c1c4-46a4-bef9-88c817063e28")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J46")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer_US")
 		(at 152.4 53.34 0)
 		(mirror x)
@@ -4903,6 +5848,103 @@
 		)
 	)
 	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 92.71 38.1 180)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9033ea8-3e0b-4b08-8f8e-f7771cbb0289")
+		(property "Reference" "J47"
+			(at 92.075 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 92.71 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 92.71 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 92.71 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 92.71 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cf3229b0-c2a5-4025-823a-64b181d021e1")
+		)
+		(pin "2"
+			(uuid "0d368063-9d20-4142-b095-eccd665722b0")
+		)
+		(pin "1"
+			(uuid "1ed5da5c-efb1-47bc-b925-1fd48c2801ff")
+		)
+		(pin "4"
+			(uuid "1c5be313-1376-4bc0-894d-e184f82eb215")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J47")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer_Trim_US")
 		(at 177.8 38.1 90)
 		(unit 1)
@@ -5026,6 +6068,103 @@
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
 					(reference "RV8")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 92.71 76.2 180)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dfbb71be-751b-48ef-a4eb-ae81c1dc4d11")
+		(property "Reference" "J46"
+			(at 92.075 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 92.71 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 92.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 92.71 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" ""
+			(at 92.71 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cf3229b0-c2a5-4025-823a-64b181d021de")
+		)
+		(pin "2"
+			(uuid "0d368063-9d20-4142-b095-eccd665722ae")
+		)
+		(pin "1"
+			(uuid "1ed5da5c-efb1-47bc-b925-1fd48c2801fe")
+		)
+		(pin "4"
+			(uuid "3d6007ce-d5e1-4109-af4e-bd3317c57eed")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J46")
+					(unit 4)
 				)
 			)
 		)
@@ -5189,6 +6328,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 241.3 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e87df97b-dff9-40b8-b78f-b099fc51d9cf")
+		(property "Reference" "#PWR0315"
+			(at 241.3 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 241.3 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d170e5b-7583-4cec-a785-bae902aec5cd")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "#PWR0315")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Amplifier_Operational:TL074")
 		(at 177.8 50.8 0)
 		(mirror x)
@@ -5310,6 +6527,93 @@
 				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
 					(reference "U40")
 					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SynthStuff:Conn_01x04_PinHeader")
+		(at 248.92 31.75 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f84c2854-233b-44fa-8b17-453f4397b087")
+		(property "Reference" "J47"
+			(at 248.285 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_PinHeader"
+			(at 248.92 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 248.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04"
+			(at 248.92 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cf3229b0-c2a5-4025-823a-64b181d021e0")
+		)
+		(pin "2"
+			(uuid "0d368063-9d20-4142-b095-eccd665722af")
+		)
+		(pin "1"
+			(uuid "c3a14e9e-736a-4f2b-804d-13f926934cd9")
+		)
+		(pin "4"
+			(uuid "c53465c9-c1c4-46a4-bef9-88c817063e2d")
+		)
+		(instances
+			(project "DMH_BBDelay_PCB_Main_v8_3"
+				(path "/58f4306d-5387-4983-bb08-41a2313fd315/f1cf0f69-dec9-4a36-8ee9-92a4756038fb"
+					(reference "J47")
+					(unit 1)
 				)
 			)
 		)

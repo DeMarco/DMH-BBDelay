@@ -62,7 +62,7 @@
       ],
       "drc_exclusions": [
         [
-          "silk_over_copper|105828571|126854819|1e88afd4-265b-445f-b299-13eee6322357|04ab4492-0a1b-42a7-9b31-586e60042bcf",
+          "silk_over_copper|105685714|127331009|1e88afd4-265b-445f-b299-13eee6322357|04ab4492-0a1b-42a7-9b31-586e60042bcf",
           ""
         ],
         [
@@ -90,7 +90,7 @@
           ""
         ],
         [
-          "silk_over_copper|70166666|130935771|359c41eb-84e0-41cf-89c7-cbf592a26b30|4911ad70-83ac-4052-ad13-bdc1271bf246",
+          "silk_over_copper|70214285|131100000|359c41eb-84e0-41cf-89c7-cbf592a26b30|4911ad70-83ac-4052-ad13-bdc1271bf246",
           ""
         ],
         [
@@ -102,11 +102,11 @@
           ""
         ],
         [
-          "silk_over_copper|93400000|154685714|9703f1e6-c372-448c-b41f-2477061ab940|155cf1a3-1f85-446c-a562-98b3644b39c3",
+          "silk_over_copper|93235771|154733333|9703f1e6-c372-448c-b41f-2477061ab940|155cf1a3-1f85-446c-a562-98b3644b39c3",
           ""
         ],
         [
-          "silk_over_copper|98585714|127331009|0c7fc45e-7462-48f5-8a55-3e86f490fde8|eaddad73-9072-460f-ab25-d0f6e97d9b42",
+          "silk_over_copper|98728571|126854819|0c7fc45e-7462-48f5-8a55-3e86f490fde8|eaddad73-9072-460f-ab25-d0f6e97d9b42",
           ""
         ]
       ],
@@ -1239,7 +1239,7 @@
         "uuid": "58f4306d-5387-4983-bb08-41a2313fd315"
       }
     ],
-    "used_designators": "U35",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
