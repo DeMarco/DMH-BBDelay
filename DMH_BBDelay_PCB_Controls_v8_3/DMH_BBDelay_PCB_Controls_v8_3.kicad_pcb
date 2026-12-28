@@ -8963,7 +8963,7 @@
 			(at 0 -8 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "2c5c336d-e99e-42fe-91d6-357730292f07")
+			(uuid "a4a943b3-6ecc-4b1a-8bd0-a1955701897d")
 			(effects
 				(font
 					(size 1 1)
@@ -8975,7 +8975,8 @@
 			(at 0 -6.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "f8910a6b-fda5-4f51-b844-a41106d53700")
+			(hide yes)
+			(uuid "07606df3-26eb-4094-a6c3-f9ef913d1edb")
 			(effects
 				(font
 					(size 1 1)
@@ -8988,7 +8989,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b9dabb5c-0485-457f-a1d0-f515ef691e7f")
+			(uuid "e08d8fee-0158-47b0-a735-837443dc8630")
 			(effects
 				(font
 					(size 1 1)
@@ -9001,7 +9002,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e055a67-7291-4145-b8c7-480f276472de")
+			(uuid "940af555-360a-4fa8-bacb-2e443d5a1513")
 			(effects
 				(font
 					(size 1 1)
@@ -11380,7 +11381,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x8.7mm*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm* SSOP*5.3x6.2mm*P0.65mm* MSOP*3x3mm*P0.5mm*")
-		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/edf581e3-1be3-4208-9444-777717626988")
+		(path "/f1cf0f69-dec9-4a36-8ee9-92a4756038fb/5b909d6b-1878-4d10-a4ac-af94aa0c8768")
 		(sheetname "/Attenuverters/")
 		(sheetfile "Attenuverters.kicad_sch")
 		(units
@@ -15530,6 +15531,7 @@
 			(at 0 -6.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "3ac09ba0-a1c1-4b73-81bb-2d2e98afc23b")
 			(effects
 				(font
@@ -17960,7 +17962,7 @@
 				(pins "4")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -24934,6 +24936,7 @@
 			(at 0 -6.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "d0d20469-2327-4d41-ac2d-d5c7e99b6083")
 			(effects
 				(font
@@ -30280,7 +30283,7 @@
 				(pins "4")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.38 -1.38)
@@ -30672,6 +30675,7 @@
 			(at 0 -6.5 0)
 			(unlocked yes)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "767469f7-c139-4b5a-ad40-4d315c225bd3")
 			(effects
 				(font
@@ -35251,6 +35255,50 @@
 		(fill no)
 		(layer "User.9")
 		(uuid "00a9661b-bc4e-493a-9a57-d5b24a34753b")
+	)
+	(gr_text "DPDT On-Off-On"
+		(at 62.5 76 90)
+		(layer "F.SilkS")
+		(uuid "64a8271d-f86f-45fa-acae-b93827f3d86d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "DPDT 3-way"
+		(at 90 91.5 90)
+		(layer "F.SilkS")
+		(uuid "8f3f068d-ac9e-414e-967b-c6edeeb3b27f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "DPDT On-On"
+		(at 110 91.5 90)
+		(layer "F.SilkS")
+		(uuid "2146431a-99ab-4e6e-8f2f-f9dba1265983")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "DPDT On-Off-On"
+		(at 137.5 76 90)
+		(layer "F.SilkS")
+		(uuid "6d9e12f4-cd7a-4979-9ac6-f0be2f5e1485")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
 	)
 	(gr_text "TP3"
 		(at 148.7 142.8 90)

@@ -496,7 +496,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -507,7 +507,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.1524,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -515,9 +515,9 @@
       },
       {
         "bus_width": 12,
-        "line_style": 3,
-        "name": "Clock A",
-        "pcb_color": "rgb(204, 102, 0)",
+        "line_style": 1,
+        "name": "Audio",
+        "pcb_color": "rgb(194, 0, 194)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": "",
@@ -525,13 +525,49 @@
       },
       {
         "bus_width": 12,
-        "line_style": 3,
-        "name": "Clock B",
-        "pcb_color": "rgb(194, 194, 0)",
+        "line_style": 0,
+        "name": "CV",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": "",
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.245,
+        "diff_pair_width": 0.2,
+        "line_style": 2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Clock A",
+        "pcb_color": "rgb(204, 102, 0)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1524,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 12
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.5,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Clock B",
+        "pcb_color": "rgb(194, 194, 0)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1524,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 12
       },
       {
         "bus_width": 12,
@@ -543,7 +579,7 @@
         "microvia_drill": 0.1,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -692,6 +728,46 @@
       {
         "netclass": "Power",
         "pattern": "GND"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "*A_In_*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "*B_In_*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "*Out*"
+      },
+      {
+        "netclass": "CV",
+        "pattern": "*CV*"
+      },
+      {
+        "netclass": "CV",
+        "pattern": "*Pot*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "*Wet*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "*Dry*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "PP_Sw*p2*"
+      },
+      {
+        "netclass": "Clock A",
+        "pattern": "Clock*A*"
+      },
+      {
+        "netclass": "Clock B",
+        "pattern": "Clock*B*"
       }
     ]
   },

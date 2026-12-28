@@ -3794,7 +3794,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "39d898af-cb7e-42b8-92a1-96c6cd3a872a")
 		(property "Reference" "J47"
@@ -4572,7 +4572,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "64bf9edb-eec3-4f32-845d-57642e0f4983")
 		(property "Reference" "J46"
@@ -5643,7 +5643,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c2646e2e-9df8-44cb-a06c-eb7371cbad04")
 		(property "Reference" "J46"
@@ -5740,7 +5740,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "cd0e555a-7230-4742-8a98-1672242ec6e0")
 		(property "Reference" "J46"
@@ -5965,7 +5965,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "dce65144-4ecc-44e4-b56e-3cc8820b8c54")
 		(property "Reference" "J47"
@@ -6220,7 +6220,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ea0d6f58-e5c3-4a8a-b227-7f610f497189")
 		(property "Reference" "J46"
@@ -6443,7 +6443,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "f2e98b58-1a09-437f-8878-b5658d55a701")
 		(property "Reference" "J47"
@@ -6608,7 +6608,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "f9f83cb5-f125-41e6-87e4-c40a92e79319")
 		(property "Reference" "J47"
